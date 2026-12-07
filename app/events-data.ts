@@ -5,7 +5,7 @@ export const pastEvents = [
     "edition": "White Boat Party",
     "date": "27 November 2026",
     "iso": "2026-11-27",
-    "cover": "seadeck-november-2026-029",
+    "cover": "seadeck-november-2026-057",
     "images": [
       "seadeck-november-2026-001",
       "seadeck-november-2026-003",
