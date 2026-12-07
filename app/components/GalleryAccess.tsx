@@ -44,7 +44,7 @@ export default function GalleryAccess({ children }: { children: ReactNode }) {
 
   return <section className={styles.galleryAccess} aria-labelledby="gallery-access-title">
     <p className={styles.eyebrow}>The SEADECK photo gallery</p>
-    <h2 id="gallery-access-title">FIND YOUR NIGHT</h2>
+    <h2 id="gallery-access-title">MYTHOS WHITE BOAT PARTY PHOTOS</h2>
     <p>Enter your details to view the photos from our White Boat Party.</p>
     <form onSubmit={submit} className={styles.form}>
       <input type="hidden" name="_subject" value="MYTHOS SEADECK photo gallery access" />

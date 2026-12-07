@@ -36,7 +36,7 @@ export default function Home() {
           <div className={styles.heroBottom}>
             <p className={styles.heroMeta}>THE WHITE BOAT PARTY HAS WRAPPED</p>
             <p className={styles.heroTiming}>NEXT EVENT COMING SOON</p>
-            <Link href={LATEST_EVENT_GALLERY_URL} className={styles.button}>Relive SEADECK</Link>
+            <Link href={LATEST_EVENT_GALLERY_URL} className={styles.button}>SEADECK WHITE BOAT PARTY PHOTOS</Link>
           </div>
         </div>
       </section>

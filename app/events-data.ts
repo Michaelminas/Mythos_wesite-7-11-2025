@@ -8,7 +8,6 @@ export const pastEvents = [
     "cover": "seadeck-november-2026-029",
     "images": [
       "seadeck-november-2026-001",
-      "seadeck-november-2026-002",
       "seadeck-november-2026-003",
       "seadeck-november-2026-004",
       "seadeck-november-2026-005",
@@ -4126,11 +4125,6 @@ export const photoDetails: Record<string, { width: number; height: number; alt: 
     "width": 1600,
     "height": 1067,
     "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 1"
-  },
-  "seadeck-november-2026-002": {
-    "width": 1067,
-    "height": 1600,
-    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 2"
   },
   "seadeck-november-2026-003": {
     "width": 1067,

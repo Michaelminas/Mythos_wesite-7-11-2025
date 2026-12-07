@@ -148,3 +148,6 @@
 .galleryAccess .formNote{line-height:1.7;overflow-wrap:anywhere}.galleryAccess .formNote a{text-decoration:underline}
 .galleryAccess .button{width:100%}.galleryAccess [role=status]{line-height:1.6}
 @media(max-width:600px){.galleryAccess{margin:0 6% 60px;padding:26px 20px}.galleryAccess .fields{grid-template-columns:1fr}}
+
+.heroBottom .button{max-width:100%;white-space:normal;text-align:center}
+@media(max-width:600px){.heroBottom .button{max-width:340px;min-width:0;width:100%;padding:18px 20px;font-size:11px;line-height:1.5}}
