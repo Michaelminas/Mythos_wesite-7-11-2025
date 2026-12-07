@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from 'next'
-import { TICKET_DOMAIN } from './config'
 import './base.css'
 import localFont from 'next/font/local'
 
@@ -19,16 +18,16 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/',
   },
-  title: 'MYTHOS White Boat Party | SEADECK | 27 November 2026',
-  description: 'Join MYTHOS aboard SEADECK on Friday 27 November 2026 for the White Boat Party on Sydney Harbour. Greek, Eurohouse and Ibiza anthems. Book tickets.',
-  keywords: 'MYTHOS, SEADECK, White Boat Party, 27 November 2026, Sydney Harbour, Greek music, Eurohouse, Ibiza anthems, boat party tickets',
+  title: 'MYTHOS | Next Event Coming Soon | Sydney',
+  description: 'Relive the MYTHOS White Boat Party at SEADECK in our photo archive. Our next Sydney event is coming soon. Follow for the announcement.',
+  keywords: 'MYTHOS, SEADECK, White Boat Party, 27 November 2026, Sydney Harbour, Greek music, Eurohouse, Ibiza anthems, event photos, next event coming soon',
   authors: [{ name: 'MYTHOS Entertainment' }],
   verification: {
     google: '_bSUsETV80XS12d_O4pxna5Reiw5WRB1VsdTP_OGQYQ',
   },
   openGraph: {
-    title: 'MYTHOS White Boat Party | SEADECK | 27 November 2026',
-    description: 'Join MYTHOS aboard SEADECK on Friday 27 November 2026 for the White Boat Party on Sydney Harbour. Greek, Eurohouse and Ibiza anthems. Book tickets.',
+    title: 'MYTHOS | Next Event Coming Soon | Sydney',
+    description: 'Relive the MYTHOS White Boat Party at SEADECK in our photo archive. Our next Sydney event is coming soon. Follow for the announcement.',
     type: 'website',
     url: 'https://www.mythosentertainment.com.au',
     siteName: 'MYTHOS',
@@ -44,8 +43,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary',
-    title: 'MYTHOS White Boat Party | SEADECK | 27 November 2026',
-    description: 'Join MYTHOS aboard SEADECK on Friday 27 November 2026 for the White Boat Party on Sydney Harbour. Greek, Eurohouse and Ibiza anthems. Book tickets.',
+    title: 'MYTHOS | Next Event Coming Soon | Sydney',
+    description: 'Relive the MYTHOS White Boat Party at SEADECK in our photo archive. Our next Sydney event is coming soon. Follow for the announcement.',
     images: ['/mythos-branding/mythos-o-no-bg.png'],
   },
 }
@@ -67,7 +66,6 @@ export default function RootLayout({
     <html lang="en-AU">
       <head>
         {/* DNS Prefetch for external domains */}
-        <link rel="dns-prefetch" href={TICKET_DOMAIN} />
         <link rel="dns-prefetch" href="https://formspree.io" />
 
         {/* Preload critical assets */}

@@ -125,3 +125,19 @@
 .vip .form{background:#e8e1d6f2;color:#231f20;padding:32px;border:1px solid #ffffff38}
 .vipIntro h2{margin-bottom:0;text-align:left}
 @media(max-width:600px){.vip{background-position:58% center;gap:32px}.vip::before{background:rgba(35,31,32,.58)}.vip .form{padding:24px 20px}.vipIntro h2{margin-bottom:0}}
+
+/* Post-event announcement keeps the established hero and mobile proportions. */
+.hero h1.nextChapterTitle{font-size:clamp(58px,8.3vw,126px);line-height:.94;letter-spacing:-.045em}
+.hero h1.nextChapterTitle>span{font-size:inherit;letter-spacing:inherit;display:block;max-width:none;white-space:nowrap}
+.vipIntro>p{max-width:460px;line-height:1.7;margin-top:24px}
+@media(max-width:700px){.hero h1.nextChapterTitle{font-size:clamp(48px,14vw,92px)}.mobileTickets>span{font-size:9px;letter-spacing:.06em}}
+
+.vip .vipIntro>p:not(.eyebrow){color:var(--paper)}
+.heroShade{background:linear-gradient(180deg,rgba(35,31,32,.48),rgba(35,31,32,.38) 50%,rgba(35,31,32,.75))}
+.hero h1.nextChapterTitle{color:var(--paper)}
+
+/* Balance the upcoming-event label and its intermediate callout. */
+.eventCard .cardTop>span{flex:1;text-align:left}
+.eventCard .cardTop>img{flex-shrink:0}
+.eventCard .cardVenue{margin:28px 0!important}
+.eventCard .cardVenue+dl{margin-top:0}

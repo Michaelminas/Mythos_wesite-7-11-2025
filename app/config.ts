@@ -1,3 +1,3 @@
-export const TICKET_URL = 'https://www.eventbrite.com.au/e/mythos-white-boat-party-seadeck-tickets-2003437426273?aff=WEB'
-export const TICKET_DOMAIN = 'https://www.eventbrite.com'
+export const LATEST_EVENT_GALLERY_URL = '/events/seadeck-white-boat-party-november-2026/'
+export const INSTAGRAM_URL = 'https://www.instagram.com/mythos.syd/'
 export const INSTAGRAM_EMBED_URL = 'https://www.instagram.com/p/DW8NuJ7EmMs/embed'

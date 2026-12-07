@@ -3,7 +3,7 @@
 import { useEffect, useRef } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
-import { TICKET_URL } from '../config'
+import { LATEST_EVENT_GALLERY_URL } from '../config'
 import styles from '../refresh.module.css'
 
 export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
@@ -37,6 +37,6 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
   return <header ref={header} className={`${styles.header} ${overlay ? styles.overlayHeader : ''}`}>
     <Link href="/" aria-label="MYTHOS home" className={styles.logo}><Image src="/mythos-branding/logo-final.png" alt="MYTHOS" width={250} height={36} priority /></Link>
     <nav aria-label="Main navigation"><Link href="/#next-event">Next event</Link><Link href="/#past-events">Past events</Link><Link href="/#vip">VIP Tables</Link><a href="/planning/" className={styles.planningLink}>Plan your event</a></nav>
-    <a href={TICKET_URL} className={styles.smallButton}>Get tickets</a>
+    <a href={LATEST_EVENT_GALLERY_URL} className={styles.smallButton}>View photos</a>
   </header>
 }

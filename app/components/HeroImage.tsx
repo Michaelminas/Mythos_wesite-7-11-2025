@@ -52,5 +52,5 @@ export default function HeroImage() {
     }
   }, [])
 
-  return <Image ref={image} src="/seadeck/white-boat-party-ocean.webp" alt="" fill priority sizes="100vw" className={styles.heroImage} />
+  return <Image ref={image} src="/events/seadeck-november-2026-063.webp" alt="" fill priority sizes="100vw" className={styles.heroImage} />
 }

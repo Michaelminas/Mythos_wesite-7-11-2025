@@ -1,5 +1,186 @@
 export const pastEvents = [
   {
+    "slug": "seadeck-white-boat-party-november-2026",
+    "venue": "SEADECK",
+    "edition": "White Boat Party",
+    "date": "27 November 2026",
+    "iso": "2026-11-27",
+    "cover": "seadeck-november-2026-029",
+    "images": [
+      "seadeck-november-2026-001",
+      "seadeck-november-2026-002",
+      "seadeck-november-2026-003",
+      "seadeck-november-2026-004",
+      "seadeck-november-2026-005",
+      "seadeck-november-2026-006",
+      "seadeck-november-2026-007",
+      "seadeck-november-2026-008",
+      "seadeck-november-2026-009",
+      "seadeck-november-2026-010",
+      "seadeck-november-2026-011",
+      "seadeck-november-2026-012",
+      "seadeck-november-2026-013",
+      "seadeck-november-2026-014",
+      "seadeck-november-2026-015",
+      "seadeck-november-2026-016",
+      "seadeck-november-2026-017",
+      "seadeck-november-2026-018",
+      "seadeck-november-2026-019",
+      "seadeck-november-2026-020",
+      "seadeck-november-2026-021",
+      "seadeck-november-2026-022",
+      "seadeck-november-2026-023",
+      "seadeck-november-2026-024",
+      "seadeck-november-2026-025",
+      "seadeck-november-2026-026",
+      "seadeck-november-2026-027",
+      "seadeck-november-2026-028",
+      "seadeck-november-2026-029",
+      "seadeck-november-2026-030",
+      "seadeck-november-2026-031",
+      "seadeck-november-2026-032",
+      "seadeck-november-2026-033",
+      "seadeck-november-2026-034",
+      "seadeck-november-2026-035",
+      "seadeck-november-2026-036",
+      "seadeck-november-2026-037",
+      "seadeck-november-2026-038",
+      "seadeck-november-2026-039",
+      "seadeck-november-2026-040",
+      "seadeck-november-2026-041",
+      "seadeck-november-2026-042",
+      "seadeck-november-2026-043",
+      "seadeck-november-2026-044",
+      "seadeck-november-2026-045",
+      "seadeck-november-2026-046",
+      "seadeck-november-2026-047",
+      "seadeck-november-2026-048",
+      "seadeck-november-2026-049",
+      "seadeck-november-2026-051",
+      "seadeck-november-2026-052",
+      "seadeck-november-2026-053",
+      "seadeck-november-2026-054",
+      "seadeck-november-2026-055",
+      "seadeck-november-2026-056",
+      "seadeck-november-2026-057",
+      "seadeck-november-2026-058",
+      "seadeck-november-2026-059",
+      "seadeck-november-2026-060",
+      "seadeck-november-2026-061",
+      "seadeck-november-2026-062",
+      "seadeck-november-2026-063",
+      "seadeck-november-2026-064",
+      "seadeck-november-2026-065",
+      "seadeck-november-2026-066",
+      "seadeck-november-2026-067",
+      "seadeck-november-2026-068",
+      "seadeck-november-2026-069",
+      "seadeck-november-2026-070",
+      "seadeck-november-2026-071",
+      "seadeck-november-2026-072",
+      "seadeck-november-2026-073",
+      "seadeck-november-2026-074",
+      "seadeck-november-2026-075",
+      "seadeck-november-2026-076",
+      "seadeck-november-2026-077",
+      "seadeck-november-2026-078",
+      "seadeck-november-2026-079",
+      "seadeck-november-2026-080",
+      "seadeck-november-2026-081",
+      "seadeck-november-2026-082",
+      "seadeck-november-2026-083",
+      "seadeck-november-2026-084",
+      "seadeck-november-2026-085",
+      "seadeck-november-2026-086",
+      "seadeck-november-2026-087",
+      "seadeck-november-2026-088",
+      "seadeck-november-2026-089",
+      "seadeck-november-2026-090",
+      "seadeck-november-2026-091",
+      "seadeck-november-2026-092",
+      "seadeck-november-2026-093",
+      "seadeck-november-2026-094",
+      "seadeck-november-2026-095",
+      "seadeck-november-2026-096",
+      "seadeck-november-2026-097",
+      "seadeck-november-2026-098",
+      "seadeck-november-2026-099",
+      "seadeck-november-2026-100",
+      "seadeck-november-2026-101",
+      "seadeck-november-2026-102",
+      "seadeck-november-2026-103",
+      "seadeck-november-2026-104",
+      "seadeck-november-2026-105",
+      "seadeck-november-2026-106",
+      "seadeck-november-2026-107",
+      "seadeck-november-2026-108",
+      "seadeck-november-2026-109",
+      "seadeck-november-2026-110",
+      "seadeck-november-2026-111",
+      "seadeck-november-2026-112",
+      "seadeck-november-2026-113",
+      "seadeck-november-2026-114",
+      "seadeck-november-2026-115",
+      "seadeck-november-2026-116",
+      "seadeck-november-2026-117",
+      "seadeck-november-2026-118",
+      "seadeck-november-2026-119",
+      "seadeck-november-2026-120",
+      "seadeck-november-2026-121",
+      "seadeck-november-2026-122",
+      "seadeck-november-2026-123",
+      "seadeck-november-2026-124",
+      "seadeck-november-2026-125",
+      "seadeck-november-2026-126",
+      "seadeck-november-2026-127",
+      "seadeck-november-2026-128",
+      "seadeck-november-2026-129",
+      "seadeck-november-2026-130",
+      "seadeck-november-2026-131",
+      "seadeck-november-2026-132",
+      "seadeck-november-2026-133",
+      "seadeck-november-2026-134",
+      "seadeck-november-2026-135",
+      "seadeck-november-2026-136",
+      "seadeck-november-2026-137",
+      "seadeck-november-2026-138",
+      "seadeck-november-2026-139",
+      "seadeck-november-2026-140",
+      "seadeck-november-2026-141",
+      "seadeck-november-2026-142",
+      "seadeck-november-2026-143",
+      "seadeck-november-2026-144",
+      "seadeck-november-2026-145",
+      "seadeck-november-2026-146",
+      "seadeck-november-2026-147",
+      "seadeck-november-2026-148",
+      "seadeck-november-2026-149",
+      "seadeck-november-2026-150",
+      "seadeck-november-2026-151",
+      "seadeck-november-2026-152",
+      "seadeck-november-2026-153",
+      "seadeck-november-2026-154",
+      "seadeck-november-2026-155",
+      "seadeck-november-2026-156",
+      "seadeck-november-2026-157",
+      "seadeck-november-2026-158",
+      "seadeck-november-2026-159",
+      "seadeck-november-2026-160",
+      "seadeck-november-2026-161",
+      "seadeck-november-2026-162",
+      "seadeck-november-2026-163",
+      "seadeck-november-2026-164",
+      "seadeck-november-2026-165",
+      "seadeck-november-2026-166",
+      "seadeck-november-2026-167",
+      "seadeck-november-2026-168",
+      "seadeck-november-2026-169",
+      "seadeck-november-2026-170",
+      "seadeck-november-2026-171",
+      "seadeck-november-2026-172"
+    ]
+  },
+  {
     "slug": "pelicano-takeover-september-2026",
     "venue": "PELICANO",
     "edition": "Full venue takeover",
@@ -3940,5 +4121,860 @@ export const photoDetails: Record<string, { width: number; height: number; alt: 
     "width": 933,
     "height": 1400,
     "alt": "MYTHOS at PELICANO, 19 September 2026 \u2014 watermarked event photograph"
+  },
+  "seadeck-november-2026-001": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 1"
+  },
+  "seadeck-november-2026-002": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 2"
+  },
+  "seadeck-november-2026-003": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 3"
+  },
+  "seadeck-november-2026-004": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 4"
+  },
+  "seadeck-november-2026-005": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 5"
+  },
+  "seadeck-november-2026-006": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 6"
+  },
+  "seadeck-november-2026-007": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 7"
+  },
+  "seadeck-november-2026-008": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 8"
+  },
+  "seadeck-november-2026-009": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 9"
+  },
+  "seadeck-november-2026-010": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 10"
+  },
+  "seadeck-november-2026-011": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 11"
+  },
+  "seadeck-november-2026-012": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 12"
+  },
+  "seadeck-november-2026-013": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 13"
+  },
+  "seadeck-november-2026-014": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 14"
+  },
+  "seadeck-november-2026-015": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 15"
+  },
+  "seadeck-november-2026-016": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 16"
+  },
+  "seadeck-november-2026-017": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 17"
+  },
+  "seadeck-november-2026-018": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 18"
+  },
+  "seadeck-november-2026-019": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 19"
+  },
+  "seadeck-november-2026-020": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 20"
+  },
+  "seadeck-november-2026-021": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 21"
+  },
+  "seadeck-november-2026-022": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 22"
+  },
+  "seadeck-november-2026-023": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 23"
+  },
+  "seadeck-november-2026-024": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 24"
+  },
+  "seadeck-november-2026-025": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 25"
+  },
+  "seadeck-november-2026-026": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 26"
+  },
+  "seadeck-november-2026-027": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 27"
+  },
+  "seadeck-november-2026-028": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 28"
+  },
+  "seadeck-november-2026-029": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 29"
+  },
+  "seadeck-november-2026-030": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 30"
+  },
+  "seadeck-november-2026-031": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 31"
+  },
+  "seadeck-november-2026-032": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 32"
+  },
+  "seadeck-november-2026-033": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 33"
+  },
+  "seadeck-november-2026-034": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 34"
+  },
+  "seadeck-november-2026-035": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 35"
+  },
+  "seadeck-november-2026-036": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 36"
+  },
+  "seadeck-november-2026-037": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 37"
+  },
+  "seadeck-november-2026-038": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 38"
+  },
+  "seadeck-november-2026-039": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 39"
+  },
+  "seadeck-november-2026-040": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 40"
+  },
+  "seadeck-november-2026-041": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 41"
+  },
+  "seadeck-november-2026-042": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 42"
+  },
+  "seadeck-november-2026-043": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 43"
+  },
+  "seadeck-november-2026-044": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 44"
+  },
+  "seadeck-november-2026-045": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 45"
+  },
+  "seadeck-november-2026-046": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 46"
+  },
+  "seadeck-november-2026-047": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 47"
+  },
+  "seadeck-november-2026-048": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 48"
+  },
+  "seadeck-november-2026-049": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 49"
+  },
+  "seadeck-november-2026-051": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 51"
+  },
+  "seadeck-november-2026-052": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 52"
+  },
+  "seadeck-november-2026-053": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 53"
+  },
+  "seadeck-november-2026-054": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 54"
+  },
+  "seadeck-november-2026-055": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 55"
+  },
+  "seadeck-november-2026-056": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 56"
+  },
+  "seadeck-november-2026-057": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 57"
+  },
+  "seadeck-november-2026-058": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 58"
+  },
+  "seadeck-november-2026-059": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 59"
+  },
+  "seadeck-november-2026-060": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 60"
+  },
+  "seadeck-november-2026-061": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 61"
+  },
+  "seadeck-november-2026-062": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 62"
+  },
+  "seadeck-november-2026-063": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 63"
+  },
+  "seadeck-november-2026-064": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 64"
+  },
+  "seadeck-november-2026-065": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 65"
+  },
+  "seadeck-november-2026-066": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 66"
+  },
+  "seadeck-november-2026-067": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 67"
+  },
+  "seadeck-november-2026-068": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 68"
+  },
+  "seadeck-november-2026-069": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 69"
+  },
+  "seadeck-november-2026-070": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 70"
+  },
+  "seadeck-november-2026-071": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 71"
+  },
+  "seadeck-november-2026-072": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 72"
+  },
+  "seadeck-november-2026-073": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 73"
+  },
+  "seadeck-november-2026-074": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 74"
+  },
+  "seadeck-november-2026-075": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 75"
+  },
+  "seadeck-november-2026-076": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 76"
+  },
+  "seadeck-november-2026-077": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 77"
+  },
+  "seadeck-november-2026-078": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 78"
+  },
+  "seadeck-november-2026-079": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 79"
+  },
+  "seadeck-november-2026-080": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 80"
+  },
+  "seadeck-november-2026-081": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 81"
+  },
+  "seadeck-november-2026-082": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 82"
+  },
+  "seadeck-november-2026-083": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 83"
+  },
+  "seadeck-november-2026-084": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 84"
+  },
+  "seadeck-november-2026-085": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 85"
+  },
+  "seadeck-november-2026-086": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 86"
+  },
+  "seadeck-november-2026-087": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 87"
+  },
+  "seadeck-november-2026-088": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 88"
+  },
+  "seadeck-november-2026-089": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 89"
+  },
+  "seadeck-november-2026-090": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 90"
+  },
+  "seadeck-november-2026-091": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 91"
+  },
+  "seadeck-november-2026-092": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 92"
+  },
+  "seadeck-november-2026-093": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 93"
+  },
+  "seadeck-november-2026-094": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 94"
+  },
+  "seadeck-november-2026-095": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 95"
+  },
+  "seadeck-november-2026-096": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 96"
+  },
+  "seadeck-november-2026-097": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 97"
+  },
+  "seadeck-november-2026-098": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 98"
+  },
+  "seadeck-november-2026-099": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 99"
+  },
+  "seadeck-november-2026-100": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 100"
+  },
+  "seadeck-november-2026-101": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 101"
+  },
+  "seadeck-november-2026-102": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 102"
+  },
+  "seadeck-november-2026-103": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 103"
+  },
+  "seadeck-november-2026-104": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 104"
+  },
+  "seadeck-november-2026-105": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 105"
+  },
+  "seadeck-november-2026-106": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 106"
+  },
+  "seadeck-november-2026-107": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 107"
+  },
+  "seadeck-november-2026-108": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 108"
+  },
+  "seadeck-november-2026-109": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 109"
+  },
+  "seadeck-november-2026-110": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 110"
+  },
+  "seadeck-november-2026-111": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 111"
+  },
+  "seadeck-november-2026-112": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 112"
+  },
+  "seadeck-november-2026-113": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 113"
+  },
+  "seadeck-november-2026-114": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 114"
+  },
+  "seadeck-november-2026-115": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 115"
+  },
+  "seadeck-november-2026-116": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 116"
+  },
+  "seadeck-november-2026-117": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 117"
+  },
+  "seadeck-november-2026-118": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 118"
+  },
+  "seadeck-november-2026-119": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 119"
+  },
+  "seadeck-november-2026-120": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 120"
+  },
+  "seadeck-november-2026-121": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 121"
+  },
+  "seadeck-november-2026-122": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 122"
+  },
+  "seadeck-november-2026-123": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 123"
+  },
+  "seadeck-november-2026-124": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 124"
+  },
+  "seadeck-november-2026-125": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 125"
+  },
+  "seadeck-november-2026-126": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 126"
+  },
+  "seadeck-november-2026-127": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 127"
+  },
+  "seadeck-november-2026-128": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 128"
+  },
+  "seadeck-november-2026-129": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 129"
+  },
+  "seadeck-november-2026-130": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 130"
+  },
+  "seadeck-november-2026-131": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 131"
+  },
+  "seadeck-november-2026-132": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 132"
+  },
+  "seadeck-november-2026-133": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 133"
+  },
+  "seadeck-november-2026-134": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 134"
+  },
+  "seadeck-november-2026-135": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 135"
+  },
+  "seadeck-november-2026-136": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 136"
+  },
+  "seadeck-november-2026-137": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 137"
+  },
+  "seadeck-november-2026-138": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 138"
+  },
+  "seadeck-november-2026-139": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 139"
+  },
+  "seadeck-november-2026-140": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 140"
+  },
+  "seadeck-november-2026-141": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 141"
+  },
+  "seadeck-november-2026-142": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 142"
+  },
+  "seadeck-november-2026-143": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 143"
+  },
+  "seadeck-november-2026-144": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 144"
+  },
+  "seadeck-november-2026-145": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 145"
+  },
+  "seadeck-november-2026-146": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 146"
+  },
+  "seadeck-november-2026-147": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 147"
+  },
+  "seadeck-november-2026-148": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 148"
+  },
+  "seadeck-november-2026-149": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 149"
+  },
+  "seadeck-november-2026-150": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 150"
+  },
+  "seadeck-november-2026-151": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 151"
+  },
+  "seadeck-november-2026-152": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 152"
+  },
+  "seadeck-november-2026-153": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 153"
+  },
+  "seadeck-november-2026-154": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 154"
+  },
+  "seadeck-november-2026-155": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 155"
+  },
+  "seadeck-november-2026-156": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 156"
+  },
+  "seadeck-november-2026-157": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 157"
+  },
+  "seadeck-november-2026-158": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 158"
+  },
+  "seadeck-november-2026-159": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 159"
+  },
+  "seadeck-november-2026-160": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 160"
+  },
+  "seadeck-november-2026-161": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 161"
+  },
+  "seadeck-november-2026-162": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 162"
+  },
+  "seadeck-november-2026-163": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 163"
+  },
+  "seadeck-november-2026-164": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 164"
+  },
+  "seadeck-november-2026-165": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 165"
+  },
+  "seadeck-november-2026-166": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 166"
+  },
+  "seadeck-november-2026-167": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 167"
+  },
+  "seadeck-november-2026-168": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 168"
+  },
+  "seadeck-november-2026-169": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 169"
+  },
+  "seadeck-november-2026-170": {
+    "width": 1600,
+    "height": 1067,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 170"
+  },
+  "seadeck-november-2026-171": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 171"
+  },
+  "seadeck-november-2026-172": {
+    "width": 1067,
+    "height": 1600,
+    "alt": "MYTHOS White Boat Party at SEADECK, 27 November 2026 - photograph 172"
   }
 }

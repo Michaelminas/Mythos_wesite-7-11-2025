@@ -24,7 +24,7 @@ export default function VipForm() {
   return (
     <form onSubmit={submit} action={VIP_FORM_ENDPOINT} method="POST" className={styles.form}>
       <input type="hidden" name="_subject" value="MYTHOS Entertainment VIP enquiry" />
-      <input type="hidden" name="event" value="MYTHOS White Boat Party - SEADECK, 27 November 2026" />
+      <input type="hidden" name="event" value="Next MYTHOS event - date and venue to be announced" />
       <div className={styles.fields}>
         <label>Full name<input name="name" autoComplete="name" required maxLength={120} /></label>
         <label>Email address<input name="email" type="email" autoComplete="email" required /></label>
@@ -32,11 +32,11 @@ export default function VipForm() {
         <label>Number of guests<input name="guests" type="number" min="1" step="1" required /></label>
       </div>
       <label>Anything else? <span>(optional)</span><textarea name="message" rows={3} maxLength={2000} /></label>
-      <button className={styles.button} disabled={status === 'sending'}>{status === 'sending' ? 'Sending enquiry…' : 'Enquire about VIP'}</button>
+      <button className={styles.button} disabled={status === 'sending'}>{status === 'sending' ? 'Sending enquiry…' : 'Register VIP interest'}</button>
       <p className={styles.formNote}>An enquiry is not a confirmed booking. Our team will be in touch.</p>
       <div role="status" aria-live="polite">
         {status === 'success' && <p>Thank you. Your VIP enquiry has been sent to MYTHOS.</p>}
-        {status === 'error' && <p>We couldn’t send your enquiry. Please try again or email <a href="mailto:planning@mythosentertainment.com.au">planning@mythosentertainment.com.au</a>.</p>}
+        {status === 'error' && <p>We couldn’t send your enquiry. Please try again or email <a href="mailto:mythosevents@mythosentertainment.com.au">mythosevents@mythosentertainment.com.au</a>.</p>}
       </div>
     </form>
   )

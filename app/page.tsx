@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { TICKET_URL } from './config'
+import { LATEST_EVENT_GALLERY_URL, INSTAGRAM_URL } from './config'
 import { pastEvents } from './events-data'
 import VipForm from './components/VipForm'
 import Reveal from './components/Reveal'
@@ -9,21 +9,15 @@ import HeroImage from './components/HeroImage'
 import styles from './refresh.module.css'
 
 const event = {
-  '@context': 'https://schema.org', '@type': 'MusicEvent', name: 'MYTHOS | WHITE BOAT PARTY | SEADECK',
-  description: 'Greek, Eurohouse and Ibiza anthems aboard SEADECK on Sydney Harbour. The theme is WHITE.',
-  startDate: '2026-11-27T19:45:00+11:00', endDate: '2026-11-27T23:45:00+11:00',
-  eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
-  location: { '@type': 'Place', name: 'SEADECK - King Street Wharf 9', address: { '@type': 'PostalAddress', streetAddress: 'King Street Wharf 9, Lime Street', addressLocality: 'Sydney', addressRegion: 'NSW', postalCode: '2000', addressCountry: 'AU' } },
-  image: 'https://www.mythosentertainment.com.au/mythos-branding/mythos-o-no-bg.png',
-  organizer: { '@type': 'Organization', name: 'MYTHOS Entertainment', url: 'https://www.mythosentertainment.com.au' },
-  offers: { '@type': 'Offer', url: TICKET_URL, priceCurrency: 'AUD', availability: 'https://schema.org/InStock' },
+  '@context': 'https://schema.org', '@type': 'Organization', name: 'MYTHOS Entertainment',
+  url: 'https://www.mythosentertainment.com.au', sameAs: ['https://www.instagram.com/mythos.syd/'],
 }
 const faqs = [
-  ['When is the next MYTHOS event?', 'Friday 27 November 2026. Arrive at 7:30PM sharp. Boarding begins at 7:45PM and the event runs until 11:45PM. Once the boat departs, it cannot wait for late arrivals - arrive on time so you do not miss the night.'],
-  ['Where is the event?', 'Aboard SEADECK on Sydney Harbour, at King Street Wharf 9, Sydney. Check your ticket and the organiser’s updates for boarding instructions.'],
-  ['What should I wear?', 'The theme is WHITE. Dress in your best white, with smart, classy and sophisticated attire. Women: classy attire, two-piece sets or jumpsuits, with heels or dressy flats; no sneakers. Men: polo, linen or collared shirts; dress shorts accepted. No hoodies or hats, excessive designer wear or offensive haircuts. The dress code is enforced; patrons who do not meet it may be denied entry without a refund.'],
+  ['When is the next MYTHOS event?', 'Our next chapter is coming soon. The date, venue and ticket release will be announced here and on Instagram @mythos.syd.'],
+  ['Where can I see the SEADECK photos?', 'The White Boat Party gallery is now in our archive below, alongside every chapter that came before it.'],
+  ['Can I register interest in a VIP table?', 'Yes. Leave your group details in the VIP form and our team can get in touch when the next event is announced. This is an expression of interest, not a confirmed booking.'],
   ['What music can I expect?', 'Modern and classic Greek music, Eurohouse, RNB and global sounds, with live entertainment throughout the night.'],
-  ['How do I enquire about VIP?', 'Send your group details using the VIP form. Our team will contact you about availability and options.'],
+  ['Can MYTHOS help plan my own event?', 'Visit Plan your event to explore our event planning services and send an enquiry.'],
 ]
 
 export default function Home() {
@@ -37,30 +31,29 @@ export default function Home() {
         <HeroImage />
         <div className={styles.heroShade} />
         <div className={styles.heroContent}>
-          <p className={styles.eyebrow}>MYTHOS PRESENTS · FRIDAY 27 NOVEMBER 2026</p>
-          <h1 id="event-title" aria-label="White Boat Party"><span>WHITE</span><span>BOAT PART<span className={styles.partyY}>Y</span></span></h1>
+          <p className={styles.eyebrow}>SEADECK, THANK YOU · 27 NOVEMBER 2026</p>
+          <h1 id="event-title" className={styles.nextChapterTitle}><span>THE NEXT</span><span>CHAPTER</span><span>IS COMING</span></h1>
           <div className={styles.heroBottom}>
-            <p className={styles.seadeck}>SEADECK</p>
-            <p className={styles.heroMeta}>SYDNEY HARBOUR · KING STREET WHARF 9</p>
-            <p className={styles.heroTiming}>ARRIVE 7:30PM <span>EVENT 7:45PM - 11:45PM</span></p>
-            <a href={TICKET_URL} className={styles.button}>Get tickets</a>
+            <p className={styles.heroMeta}>THE WHITE BOAT PARTY HAS WRAPPED</p>
+            <p className={styles.heroTiming}>NEXT EVENT COMING SOON</p>
+            <Link href={LATEST_EVENT_GALLERY_URL} className={styles.button}>Relive SEADECK</Link>
           </div>
         </div>
       </section>
       <section id="next-event" className={`${styles.section} ${styles.eventSection}`}>
-        <div data-reveal className={styles.eventIntro}><p className={styles.eyebrow}>MYTHOS ON THE HARBOUR</p><h2>THE NIGHT<br />THE HARBOUR<br />SEADECK</h2><p>On 27 November, MYTHOS takes over SEADECK, with Sydney Harbour as the backdrop for our next big night of Greek, Eurohouse and RNB. We’re taking the MYTHOS experience to a whole new setting this summer.</p><p>The theme is white. Dress in your best white. Summer is here, and this is the best way to start it.</p><a href={TICKET_URL} className={styles.button}>Get tickets</a></div>
-        <div data-reveal className={styles.eventCard}><div className={styles.cardTop}><span>FRIDAY 27 NOVEMBER 2026</span><Image src="/mythos-branding/mythos-o-no-bg.png" width={48} height={48} alt="" /></div><h3>WHITE<br />BOAT PARTY</h3><p className={styles.cardVenue}>SEADECK</p><dl><div><dt>Arrival</dt><dd>7:30PM</dd></div><div><dt>Event</dt><dd>7:45PM - 11:45PM</dd></div><div><dt>Location</dt><dd>King Street Wharf 9<br />Darling Harbour, Sydney</dd></div><div><dt>Theme</dt><dd>White</dd></div></dl><a href={TICKET_URL} className={styles.button}>Get tickets</a></div>
+        <div data-reveal className={styles.eventIntro}><h2>THANK YOU</h2><p>To everyone who joined us aboard SEADECK on 27 November: thank you. The White Boat Party is over, but the memories are staying with us.</p><p>Find your people in the photos. Then stay close - the next MYTHOS chapter is on its way.</p><Link href={LATEST_EVENT_GALLERY_URL} className={styles.button}>View SEADECK photos</Link></div>
+        <div data-reveal className={styles.eventCard}><div className={styles.cardTop}><span>THE NEXT CHAPTER</span><Image src="/mythos-branding/mythos-o-no-bg.png" width={48} height={48} alt="" /></div><h3>COMING<br />SOON</h3><p className={styles.cardVenue}>STAY CLOSE</p><dl><div><dt>Date</dt><dd>To be announced</dd></div><div><dt>Venue</dt><dd>To be announced</dd></div><div><dt>Tickets</dt><dd>Release details coming soon</dd></div></dl><a href={INSTAGRAM_URL} className={styles.button}>Follow MYTHOS</a></div>
       </section>
       <section id="past-events" className={`${styles.section} ${styles.archive}`}>
-        <div data-reveal className={styles.sectionHeading}><div><p className={styles.eyebrow}>The archive</p><h2>NIGHTS THAT<br />MADE MYTHOS</h2></div><div className={styles.sectionAside}><p>FOUR CHAPTERS</p></div></div>
+        <div data-reveal className={styles.sectionHeading}><div><p className={styles.eyebrow}>The archive</p><h2>NIGHTS THAT<br />MADE MYTHOS</h2></div><div className={styles.sectionAside}><p>FIVE CHAPTERS</p></div></div>
         <div className={styles.archiveGrid}>{pastEvents.map((item) => <Link data-reveal href={`/events/${item.slug}/`} className={styles.archiveCard} key={item.slug}><div className={styles.archiveImage}><Image src={`/events/${item.cover}.webp`} alt={`MYTHOS crowd at ${item.venue}, ${item.date}`} fill sizes="(max-width: 700px) 100vw, 45vw" /><span className={styles.viewPhotos}>View photos</span></div><div className={styles.archiveCaption}><div><h3>{item.venue}</h3><p>{item.edition}</p></div><time dateTime={item.iso}>{item.date}</time></div></Link>)}</div>
       </section>
-      <section id="vip" className={`${styles.section} ${styles.vip}`}><div data-reveal className={styles.vipIntro}><h2>BOOK A VIP TABLE WITH US</h2></div><VipForm /></section>
-      <section className={`${styles.section} ${styles.faq}`}><div><p className={styles.eyebrow}>Before you join us</p><h2>THE DETAILS</h2></div><div>{faqs.map(([question, answer]) => <details key={question}><summary>{question}<span aria-hidden="true">+</span></summary><p>{answer}</p></details>)}<p className={styles.policyNote}>For current ticket availability and ticket terms, <a href={TICKET_URL}>visit the official Eventbrite listing</a>.</p></div></section>
-      <section className={styles.closing} data-reveal><p className={styles.eyebrow}>Friday 27 November · SEADECK</p><h2>SEE YOU<br />ON THE HARBOUR</h2><a href={TICKET_URL} className={styles.button}>Get tickets </a></section>
+      <section id="vip" className={`${styles.section} ${styles.vip}`}><div data-reveal className={styles.vipIntro}><h2>BOOK YOUR NEXT VIP NIGHT WITH US</h2><p>Register your group’s interest for our next event. Date, venue and table options will be announced soon.</p></div><VipForm /></section>
+      <section className={`${styles.section} ${styles.faq}`}><div><p className={styles.eyebrow}>Before you join us</p><h2>THE DETAILS</h2></div><div>{faqs.map(([question, answer]) => <details key={question}><summary>{question}<span aria-hidden="true">+</span></summary><p>{answer}</p></details>)}<p className={styles.policyNote}>SEADECK has finished. Details and tickets for our next event will be announced here.</p></div></section>
+      <section className={styles.closing} data-reveal><p className={styles.eyebrow}>The next chapter is coming</p><h2>YOU’LL WANT<br />TO BE THERE</h2><a href={INSTAGRAM_URL} className={styles.button}>Follow for the announcement</a></section>
       <section className={styles.sponsors} aria-label="Sponsors"><p>With the support of</p><a href="https://www.bayvista.com.au/" aria-label="Bay Vista"><Image src="/Sponsors/bayvista-black.png" alt="Bay Vista" width={120} height={60} /></a><a href="https://www.nieosgrille.com.au/" aria-label="Nieo’s Grille"><Image src="/Sponsors/nieos-black.png" alt="Nieo’s Grille" width={120} height={60} /></a></section>
     </main>
     <footer className={styles.footer}><Image src="/mythos-branding/logo-final.png" alt="MYTHOS" width={250} height={36} /><p>House meets heritage. Sydney, Australia.</p><div><a href="https://www.instagram.com/mythos.syd/">Instagram</a><a href="https://www.tiktok.com/@mythos.syd">TikTok</a><a href="https://www.facebook.com/profile.php?id=61571632207446">Facebook</a><a href="mailto:help@mythosentertainment.com.au">Contact</a></div><small>© {new Date().getFullYear()} MYTHOS Entertainment</small></footer>
-    <div className={styles.mobileTickets}><span>27 NOV · SEADECK</span><a href={TICKET_URL}>Get tickets</a></div>
+    <div className={styles.mobileTickets}><span>NEXT EVENT COMING SOON</span><Link href={LATEST_EVENT_GALLERY_URL}>View photos</Link></div>
   </div>
 }
