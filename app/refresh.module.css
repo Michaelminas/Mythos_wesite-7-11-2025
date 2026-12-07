@@ -141,3 +141,10 @@
 .eventCard .cardTop>img{flex-shrink:0}
 .eventCard .cardVenue{margin:28px 0!important}
 .eventCard .cardVenue+dl{margin-top:0}
+
+.galleryAccess{max-width:640px;margin:0 auto 80px;padding:36px;background:var(--paper);color:#231f20}
+.galleryAccess h2{font-size:clamp(30px,5vw,46px)}
+.galleryAccess>p:not(.eyebrow){margin:18px 0 28px;line-height:1.6}
+.galleryAccess .formNote{line-height:1.7;overflow-wrap:anywhere}.galleryAccess .formNote a{text-decoration:underline}
+.galleryAccess .button{width:100%}.galleryAccess [role=status]{line-height:1.6}
+@media(max-width:600px){.galleryAccess{margin:0 6% 60px;padding:26px 20px}.galleryAccess .fields{grid-template-columns:1fr}}
