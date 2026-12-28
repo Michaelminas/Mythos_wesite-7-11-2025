@@ -12,12 +12,17 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
     if (!overlay) return
     const hero = document.getElementById('event-hero')
     if (!hero || !header.current) return
+    const phone = window.matchMedia('(max-width: 600px)')
     let frame = 0
     const update = () => {
       frame = 0
       const heroBottom = hero.getBoundingClientRect().bottom
       document.documentElement.toggleAttribute('data-event-hero-passed', heroBottom <= 0)
       const distance = heroBottom - (header.current?.offsetHeight ?? 90)
+      if (phone.matches) {
+        header.current?.toggleAttribute('data-hero-ended', distance <= 0)
+        return
+      }
       const shrinkProgress = Math.max(0, Math.min(1, (hero.offsetHeight - heroBottom) / Math.max(1, hero.offsetHeight * 0.7)))
       header.current?.style.setProperty('--header-expansion', (1 - shrinkProgress).toFixed(3))
       const opacity = Math.max(0, Math.min(1, 1 - distance / 180))

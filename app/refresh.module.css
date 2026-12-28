@@ -95,19 +95,33 @@
 .header .logo img{display:block;width:100%;height:auto}
 .header nav,.overlayHeader nav{gap:10px;font-size:8px;letter-spacing:.06em;align-items:center;flex-shrink:0}
 .header nav .planningLink{padding:10px 8px;font-size:8px;letter-spacing:.04em}
-.hero{min-height:100svh;min-height:100dvh;padding-top:calc(106px + env(safe-area-inset-top,0px));padding-bottom:0}
+.hero{min-height:100vh;min-height:100lvh;padding-top:calc(106px + env(safe-area-inset-top,0px));padding-bottom:0}
 .mobileTickets{transform:translateY(110%);visibility:hidden;pointer-events:none;transition:transform .25s ease,visibility .25s}
 :global(html[data-event-hero-passed]) .mobileTickets{transform:translateY(0);visibility:visible;pointer-events:auto}
 }
 @media(max-width:360px){.header .logo,.overlayHeader .logo{width:100px;flex-basis:100px}.header nav{gap:8px}.header nav .planningLink{padding:10px 6px}}
 
 @media(max-width:600px){
-.overlayHeader{backdrop-filter:none;-webkit-backdrop-filter:none}
-.overlayHeader::before{content:'';position:absolute;left:0;right:0;bottom:100%;height:160px;background:rgba(35,31,32,var(--header-opacity));transition:background-color .55s ease;pointer-events:none}
+.overlayHeader{background:transparent;border-bottom-color:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;transition:background-color .25s ease,border-bottom-color .25s ease}
+.overlayHeader[data-hero-ended]{background:#231f20;border-bottom-color:#ffffff1c}
 }
 @media(max-width:360px){.header .logo,.overlayHeader .logo{width:88px;flex-basis:88px}.header nav,.overlayHeader nav{gap:7px;font-size:7px}.header nav .planningLink{font-size:7px;padding:10px 6px}}
 
-@media(max-width:600px){.overlayHeader::before{background:#231f20;transition:none}}
+@media (max-width: 600px) and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) and (animation-range: exit 0% exit 100%) {
+    .hero{view-timeline:--hero-scroll block}
+    .heroImage{
+      animation:phoneHeroScroll linear both;
+      animation-timeline:--hero-scroll;
+      animation-range:exit 0% exit 100%;
+    }
+  }
+}
+
+@keyframes phoneHeroScroll {
+  from{transform:translate3d(0,0,0)}
+  to{transform:translate3d(0,18%,0)}
+}
 
 /* Eventbrite-aligned event overview and vessel photography. */
 .hero{justify-content:center;padding-bottom:65px}
@@ -190,4 +204,8 @@
 @media(min-width:361px) and (max-width:420px){
   .overlayHeader .logo{width:100px;flex-basis:100px}
   .overlayHeader nav{gap:8px}
+}
+
+@media (max-width: 600px) {
+  .site .previousEventPhoto{display:none}
 }

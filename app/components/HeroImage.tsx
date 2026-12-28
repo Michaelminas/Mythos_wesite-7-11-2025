@@ -12,6 +12,7 @@ export default function HeroImage() {
     const hero = element?.closest('section')
     if (!element || !hero) return
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)')
+    const phone = window.matchMedia('(max-width: 600px)')
     let frame = 0
     let position = 0
     let previousTime = 0
@@ -30,25 +31,27 @@ export default function HeroImage() {
       else previousTime = 0
     }
     const schedule = () => {
-      if (!frame) frame = window.requestAnimationFrame(animate)
+      if (!phone.matches && !reducedMotion.matches && !frame) frame = window.requestAnimationFrame(animate)
     }
     const reset = () => {
       window.cancelAnimationFrame(frame)
       frame = 0
       position = 0
       previousTime = 0
-      element.style.transform = 'none'
-      if (!reducedMotion.matches) schedule()
+      element.style.removeProperty('transform')
+      schedule()
     }
     schedule()
     window.addEventListener('scroll', schedule, { passive: true })
     window.addEventListener('resize', schedule)
     reducedMotion.addEventListener('change', reset)
+    phone.addEventListener('change', reset)
     return () => {
       window.cancelAnimationFrame(frame)
       window.removeEventListener('scroll', schedule)
       window.removeEventListener('resize', schedule)
       reducedMotion.removeEventListener('change', reset)
+      phone.removeEventListener('change', reset)
     }
   }, [])
 
