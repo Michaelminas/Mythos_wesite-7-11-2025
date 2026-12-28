@@ -18,16 +18,16 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/',
   },
-  title: 'MYTHOS | Next Event Coming Soon | Sydney',
-  description: 'Relive the MYTHOS White Boat Party at SEADECK in our photo archive. Our next Sydney event is coming soon. Follow for the announcement.',
-  keywords: 'MYTHOS, SEADECK, White Boat Party, 27 November 2026, Sydney Harbour, Greek music, Eurohouse, Ibiza anthems, event photos, next event coming soon',
+  title: 'MYTHOS | Australia Day Weekend Boat Party | SEADECK',
+  description: 'Join MYTHOS aboard SEADECK on Friday 22 January 2027 for our Australia Day Weekend Boat Party with Greek music, Eurohouse and Ibiza anthems.',
+  keywords: 'MYTHOS, SEADECK, Australia Day Weekend, boat party, 22 January 2027, Circular Quay, Greek music, Eurohouse, Ibiza anthems',
   authors: [{ name: 'MYTHOS Entertainment' }],
   verification: {
     google: '_bSUsETV80XS12d_O4pxna5Reiw5WRB1VsdTP_OGQYQ',
   },
   openGraph: {
-    title: 'MYTHOS | Next Event Coming Soon | Sydney',
-    description: 'Relive the MYTHOS White Boat Party at SEADECK in our photo archive. Our next Sydney event is coming soon. Follow for the announcement.',
+    title: 'MYTHOS | Australia Day Weekend Boat Party | SEADECK',
+    description: 'Join MYTHOS aboard SEADECK on Friday 22 January 2027 for our Australia Day Weekend Boat Party with Greek music, Eurohouse and Ibiza anthems.',
     type: 'website',
     url: 'https://www.mythosentertainment.com.au',
     siteName: 'MYTHOS',
@@ -43,8 +43,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary',
-    title: 'MYTHOS | Next Event Coming Soon | Sydney',
-    description: 'Relive the MYTHOS White Boat Party at SEADECK in our photo archive. Our next Sydney event is coming soon. Follow for the announcement.',
+    title: 'MYTHOS | Australia Day Weekend Boat Party | SEADECK',
+    description: 'Join MYTHOS aboard SEADECK on Friday 22 January 2027 for our Australia Day Weekend Boat Party with Greek music, Eurohouse and Ibiza anthems.',
     images: ['/mythos-branding/mythos-o-no-bg.png'],
   },
 }

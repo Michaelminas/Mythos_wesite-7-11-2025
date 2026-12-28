@@ -1,6 +1,7 @@
 'use client'
 
 import { useState, type FormEvent } from 'react'
+import { NEXT_EVENT } from '../config'
 import styles from '../refresh.module.css'
 
 const VIP_FORM_ENDPOINT = 'https://formspree.io/f/mzedoqyn'
@@ -24,7 +25,7 @@ export default function VipForm() {
   return (
     <form onSubmit={submit} action={VIP_FORM_ENDPOINT} method="POST" className={styles.form}>
       <input type="hidden" name="_subject" value="MYTHOS Entertainment VIP enquiry" />
-      <input type="hidden" name="event" value="Next MYTHOS event - date and venue to be announced" />
+      <input type="hidden" name="event" value={`${NEXT_EVENT.title} | ${NEXT_EVENT.venue} | ${NEXT_EVENT.date}`} />
       <div className={styles.fields}>
         <label>Full name<input name="name" autoComplete="name" required maxLength={120} /></label>
         <label>Email address<input name="email" type="email" autoComplete="email" required /></label>

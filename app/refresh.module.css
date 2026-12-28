@@ -153,3 +153,41 @@
 @media(max-width:600px){.heroBottom .button{max-width:340px;min-width:0;width:100%;padding:18px 20px;font-size:11px;line-height:1.5}}
 
 .galleryContinue{border:0;background:transparent;color:inherit;text-decoration:underline;padding:10px 0;cursor:pointer;font:inherit;font-size:13px;align-self:flex-start}.galleryContinue:active{transform:translateY(1px)}
+
+.eventFacts{max-width:430px;margin:24px 0 0}
+.eventFacts div{display:grid;grid-template-columns:90px 1fr;gap:12px;padding:9px 0;border-top:1px solid #e8e1d64d}
+.eventFacts dt{font-size:12px;color:var(--muted)}
+.eventFacts dd{margin:0;font-size:14px}
+.site .eventFacts a,.site .vipIntro p a,.site .policyNote a{text-decoration:underline;text-underline-offset:3px}
+.site .previousEventPhoto{width:100%;max-width:560px;justify-self:center}
+.previousEventPhoto img{
+  width:100%;
+  height:auto;
+  mask-image:
+    linear-gradient(to right, transparent, #000 9%, #000 92%, transparent),
+    linear-gradient(to bottom, transparent, #000 10%, #000 87%, transparent);
+  mask-composite:intersect;
+}
+@media (min-width: 901px) {
+  .site .previousEventPhoto{
+    width:108%;
+    max-width:605px;
+  }
+
+  .previousEventPhoto img{
+    aspect-ratio:1;
+    object-fit:cover;
+    object-position:55% center;
+  }
+}
+
+.hero h1.nextChapterTitle>span{white-space:normal}
+
+@media(max-width:700px){
+  .hero h1.nextChapterTitle{font-size:clamp(36px,10.8vw,76px)}
+  .site .previousEventPhoto{justify-self:start}
+}
+@media(min-width:361px) and (max-width:420px){
+  .overlayHeader .logo{width:100px;flex-basis:100px}
+  .overlayHeader nav{gap:8px}
+}
